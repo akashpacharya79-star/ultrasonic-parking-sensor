@@ -1,8 +1,8 @@
-Parking Distance Alert (Level 1 – Embedded Systems & IoT)
+## Parking Distance Alert (Level 1 – Embedded Systems & IoT)
 
 An ultrasonic sensor measures distance and a buzzer beeps faster as an object gets closer, like a car's parking sensor.
 
-Tinkercad Simulation: https://www.tinkercad.com/things/cTWPCSycOzQ-parking-distance-simple-circuit?sharecode=IxBG_xTLZoQp1Apt_vecXWUB2dKQiDpd8dZ9nLkAcxs
+ Tinkercad Simulation : https://www.tinkercad.com/things/cTWPCSycOzQ-parking-distance-simple-circuit?sharecode=IxBG_xTLZoQp1Apt_vecXWUB2dKQiDpd8dZ9nLkAcxs
 
 What it does
 Sensor: HC-SR04 ultrasonic distance sensor (TRIG → D7, ECHO → D6).
@@ -15,18 +15,21 @@ Distance	Buzzer
 Debug: distance is printed over Serial at 9600 baud.
 Wiring
 
-Wiring diagram
-
-HC-SR04 / Buzzer	Arduino Uno
-HC-SR04    VCC	     5V
-HC-SR04    GND	    GND
-HC-SR04    TRIG	     D7
-HC-SR04    ECHO	     D6
-Buzzer      +	       D8
-Buzzer      –	      GND
 
 
-How to run
+## Wiring diagram
+
+| Component Pin | Arduino Uno Pin |
+|---|---|
+| HC-SR04 VCC | 5V |
+| HC-SR04 GND | GND |
+| HC-SR04 TRIG | D7 |
+| HC-SR04 ECHO | D6 |
+| Buzzer + | D8 |
+| Buzzer - | GND |
+
+
+## How to run
 Open the Tinkercad link above (or build the circuit from the wiring table in Tinkercad Circuits with an Arduino Uno R3, an ultrasonic distance sensor and a piezo buzzer).
 Open the Code panel, switch to Text, and paste the contents of parking_distance_alert.ino.
 Click Start Simulation, then click the ultrasonic sensor and move the object closer and farther away.
