@@ -43,8 +43,5 @@ Silent beyond 100 cm: a parking aid should stay quiet until an object is relevan
 
 
 
-parking_distance_alert.ino – Arduino code
-docs/wiring.svg – wiring diagram
-docs/tinkercad-circuit.png – screenshot of the Tinkercad circuit
 
 
