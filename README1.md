@@ -1,4 +1,4 @@
-## Parking Distance Alert (Level 1 – Embedded Systems & IoT)
+# Parking Distance Alert (Level 1 – Embedded Systems & IoT)
 
 An ultrasonic sensor measures distance and a buzzer beeps faster as an object gets closer, like a car's parking sensor.
 
@@ -17,7 +17,7 @@ Wiring
 
 
 
-## Wiring diagram
+## Wiring  diagram
 
 | Component Pin | Arduino Uno Pin |
 |---|---|
@@ -37,12 +37,16 @@ Open the Serial Monitor to see distance readings and listen for the beep rate ch
 
 To run on real hardware, wire the same pins, upload parking_distance_alert.ino from Arduino IDE (board: Arduino Uno), and open Serial Monitor at 9600 baud.
 
-Decisions
-60 ms interval: shorter intervals can pick up echoes from the previous ping.
-Echo timeout of 30 ms: limits range to about 5 m and stops pulseIn() from blocking for too long when nothing is in front of the sensor.
-Non-blocking beeps: tone(pin, freq, duration) plus millis() timing means the buzzer never freezes sensor reads.
-Linear mapping from distance to beep period: simple, predictable, and easy to tune with the constants at the top of the file.
-Silent beyond 100 cm: a parking aid should stay quiet until an object is relevant.
+## Decisions
+<br>
+60 ms interval: shorter intervals can pick up echoes from the previous ping.<br>
+Echo timeout of 30 ms: limits range to about 5 m and stops pulseIn() from blocking for too long when nothing is in front of the sensor.<br>
+
+Non-blocking beeps: tone(pin, freq, duration) plus millis() timing means the buzzer never freezes sensor reads.<br>
+
+Linear mapping from distance to beep period: simple, predictable, and easy to tune with the constants at the top of the file.<br>
+
+Silent beyond 100 cm: a parking aid should stay quiet until an object is relevant.<br>
 
 
 
